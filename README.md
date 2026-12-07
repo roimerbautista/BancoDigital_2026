@@ -88,16 +88,23 @@ BancoDigital_2026/
 
 ## 🌱 Flujo de trabajo con Git
 
-El repositorio utiliza las ramas `main`, `dev` y `data_cleaning`. Para trabajar en limpieza de datos, confirma que estás en `data_cleaning`, registra tus cambios y publícalos:
+El flujo de integración es `rama de trabajo → dev → main`. Crea cada rama de trabajo desde la versión más reciente de `dev`, no directamente desde `main`:
 
 ```bash
-git switch data_cleaning
+git switch dev
+git pull origin dev
+git switch -c data_cleaning
+```
+
+Cuando termines una tarea, publica tu rama y abre un pull request hacia `dev`:
+
+```bash
 git add .
 git commit -m "Actualiza la guía del proyecto"
 git push origin data_cleaning
 ```
 
-Cuando los cambios estén listos, abre un pull request de `data_cleaning` hacia `main` para revisarlos e integrarlos. Si el repositorio está conectado a Jenkins, comprueba el resultado de la ejecución disparada por el push en Jenkins antes de considerar que el despliegue terminó; este repositorio no incluye actualmente un `Jenkinsfile`.
+Tras revisar y fusionar las ramas de trabajo en `dev`, abre un pull request de `dev` hacia `main` para promover los cambios. Si Jenkins tiene configurado el webhook de GitHub y puede recibir conexiones, un push puede iniciar la ejecución casi al instante; con consulta SCM, se iniciará en el siguiente sondeo. Comprueba el resultado en Jenkins: `SUCCESS` confirma que el job terminó correctamente, pero el despliegue solo ocurre si el job tiene pasos explícitos para publicarlo. Este repositorio no incluye actualmente un `Jenkinsfile`.
 
 ## 🧰 Herramientas recomendadas
 
