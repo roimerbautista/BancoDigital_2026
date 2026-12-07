@@ -4,3 +4,4 @@ pymongo
 seaborn
 ipykernel
 dotenv
+matplotlib
