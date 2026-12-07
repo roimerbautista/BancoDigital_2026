@@ -68,7 +68,13 @@ py -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-En VS Code, selecciona el intérprete de `.venv` para ejecutar notebooks y scripts con las dependencias instaladas. Si añades una dependencia al proyecto, actualiza también `requirements.txt`.
+Para registrar el kernel de Jupyter del proyecto en Codespaces, ejecuta con el entorno `.venv` activo:
+
+```bash
+python -m ipykernel install --user --name banco-digital-2026 --display-name "Python (.venv) BancoDigital_2026"
+```
+
+En VS Code, selecciona **Python (.venv) BancoDigital_2026** como kernel del notebook. Si reconstruyes el Codespace, vuelve a instalar las dependencias y registra otra vez el kernel con el comando anterior. Si añades una dependencia al proyecto, actualiza también `requirements.txt`.
 
 ## 🗂️ Estructura del proyecto
 
@@ -79,7 +85,9 @@ BancoDigital_2026/
 ├── data/                 # Datos de entrada de ejemplo
 ├── database/             # Datos preparados para persistencia
 ├── docs/                 # Gráficos e informes
+├── evidence/             # Evidencias del proyecto
 ├── scripts/              # Notebooks del flujo de análisis
+│   └── 1_Create_files.ipynb
 ├── assets/               # Recursos visuales del README
 ├── main.ipynb            # Notebook principal (previsto)
 ├── requirements.txt      # Dependencias de Python
