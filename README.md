@@ -1,28 +1,58 @@
-# 🏦 Big Data bancario con Python y MongoDB
+<div align="center">
+  <img src="assets/banco-digital-banner.svg" alt="Banco Digital: datos, análisis y visualización" width="100%">
 
-Proyecto educativo para explorar un flujo de trabajo de análisis de datos bancarios: generación y limpieza de datos, almacenamiento en una base NoSQL y creación de visualizaciones. También permite practicar el uso de Git y GitHub en un entorno de desarrollo colaborativo.
+  <p><strong>De datos bancarios a conocimiento accionable.</strong><br>
+  Proyecto educativo de Big Data con Python, MongoDB y visualización.</p>
 
-> **Aviso:** los datos y procesos de este proyecto son de carácter educativo. No se deben incluir datos bancarios personales o reales.
+  <p>
+    <img src="https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3">
+    <img src="https://img.shields.io/badge/Pandas-analisis-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
+    <img src="https://img.shields.io/badge/NumPy-calculo-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+    <img src="https://img.shields.io/badge/PyMongo-driver-4B8BBE?style=flat-square" alt="PyMongo">
+    <img src="https://img.shields.io/badge/MongoDB-NoSQL-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB">
+    <img src="https://img.shields.io/badge/Seaborn-graficos-4C72B0?style=flat-square" alt="Seaborn">
+    <img src="https://img.shields.io/badge/Estado-En%20desarrollo-F2A900?style=flat-square" alt="En desarrollo">
+  </p>
+</div>
 
-## 🎯 Objetivos de aprendizaje
+## 🧭 Navegación
 
-- Comprender conceptos básicos de Big Data y bases de datos NoSQL.
-- Crear, limpiar y analizar datos con Python, Pandas y NumPy.
-- Conectar Python con MongoDB y manipular documentos.
-- Explorar y comunicar resultados con Seaborn y Matplotlib.
-- Usar Visual Studio Code, Git y GitHub en un flujo colaborativo.
+[Sobre el proyecto](#-sobre-el-proyecto) · [Flujo de trabajo](#-flujo-de-trabajo) · [Primeros pasos](#-primeros-pasos) · [Estructura](#-estructura-del-proyecto) · [Herramientas](#-herramientas-recomendadas) · [Autor](#-autor)
 
-## 🧰 Requisitos
+## 🏦 Sobre el proyecto
 
-- Python 3 (se recomienda una versión compatible con las dependencias del proyecto).
-- MongoDB local en ejecución, con la dirección predeterminada `mongodb://localhost:27017/`.
-- Visual Studio Code (opcional) y las extensiones **Python**, **MongoDB for VS Code** y **GitLens**.
+Este proyecto propone un recorrido práctico por un flujo de análisis de datos bancarios: generar y limpiar datos de ejemplo, almacenarlos en una base de datos NoSQL y presentar hallazgos mediante visualizaciones. También sirve para practicar el trabajo colaborativo con Git y GitHub.
 
-Las dependencias de Python están listadas en [`requirements.txt`](requirements.txt): Pandas, NumPy, PyMongo y Seaborn.
+> **Uso educativo:** utiliza únicamente datos ficticios o debidamente anonimizados. No subas información bancaria, personal ni confidencial al repositorio.
 
-## 🚀 Preparación del entorno
+### Objetivos
 
-Desde la terminal integrada de Visual Studio Code o Codespaces, ejecuta desde la raíz del proyecto:
+- Entender conceptos fundamentales de Big Data y bases de datos NoSQL.
+- Preparar y analizar datos con Python, Pandas y NumPy.
+- Conectar con MongoDB y trabajar con PyMongo.
+- Comunicar resultados con Seaborn y Matplotlib.
+- Practicar un flujo de trabajo colaborativo con Git y GitHub.
+
+## 🔄 Flujo de trabajo
+
+| Etapa | Actividad |
+| --- | --- |
+| **01 · Preparar** | Configurar Python, las dependencias y MongoDB. |
+| **02 · Transformar** | Generar, limpiar y preparar datos para el análisis. |
+| **03 · Almacenar** | Cargar y consultar documentos en MongoDB con PyMongo. |
+| **04 · Comunicar** | Explorar los resultados y crear visualizaciones. |
+
+## 🚀 Primeros pasos
+
+### Requisitos
+
+- Python 3 instalado.
+- MongoDB en ejecución. La conexión local predeterminada es `mongodb://localhost:27017/`.
+- Git. Visual Studio Code es opcional, pero recomendado para trabajar con notebooks.
+
+### Configurar el entorno
+
+En Codespaces o Linux/macOS, abre una terminal en la raíz del proyecto y ejecuta:
 
 ```bash
 python3 -m venv .venv
@@ -30,72 +60,61 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-En Windows, activa el entorno con:
+En Windows PowerShell:
 
 ```powershell
+py -m venv .venv
 .venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 ```
 
-Si trabajas en VS Code, selecciona el intérprete de Python ubicado en `.venv` para que los notebooks y scripts utilicen estas dependencias.
+En VS Code, selecciona el intérprete de `.venv` para ejecutar notebooks y scripts con las dependencias instaladas. Si añades una dependencia al proyecto, actualiza también `requirements.txt`.
 
-## 🗺️ Fases del proyecto
+## 🗂️ Estructura del proyecto
 
-1. **Preparación del entorno:** configurar Python, las dependencias y MongoDB.
-2. **Generación y limpieza de datos:** crear datos de ejemplo y preparar los archivos para el análisis.
-3. **Almacenamiento en MongoDB:** cargar y consultar los datos mediante PyMongo.
-4. **Visualización:** explorar los resultados con Seaborn y Matplotlib.
-
-## 🗂️ Estructura prevista
-
-La siguiente es la organización propuesta para los materiales del proyecto:
+Esta es la **estructura objetivo** para organizar los materiales; las carpetas y notebooks se pueden incorporar a medida que avance el proyecto.
 
 ```text
 BancoDigital_2026/
-├── data/
-│   ├── bancos.csv
-│   └── base.csv
-├── database/
-│   └── bancos_clean.csv
-├── docs/
-│   ├── cuentas_por_tipo.png
-│   ├── distribucion_saldos.png
-│   └── promedio_saldo_sucursal.png
-├── scripts/
-│   ├── 1_Create_files.ipynb
-│   ├── 2_Create_base_files.ipynb
-│   ├── 3_Random_data_banco.ipynb
-│   ├── 4_ETL_bank.ipynb
-│   ├── 5_Integrated_NoSQL.ipynb
-│   └── 6_Visualization_report.ipynb
-├── main.ipynb
-├── README.md
-└── requirements.txt
+├── data/                 # Datos de entrada de ejemplo
+├── database/             # Datos preparados para persistencia
+├── docs/                 # Gráficos e informes
+├── scripts/              # Notebooks del flujo de análisis
+├── assets/               # Recursos visuales del README
+├── main.ipynb            # Notebook principal (previsto)
+├── requirements.txt      # Dependencias de Python
+└── README.md             # Guía del proyecto
 ```
 
-## 🌿 Flujo de trabajo con Git
+## 🌱 Flujo de trabajo con Git
 
-Ejemplo para crear una rama de trabajo y luego integrar sus cambios en `main`:
+Ejemplo de flujo con una rama de trabajo y publicación para revisión:
 
 ```bash
-git switch -c dev/data_cleaning
+git switch -c dev/data-cleaning
 git add .
-git commit -m "Limpia los datos bancarios"
-git switch main
-git merge dev/data_cleaning
-git push origin main
+git commit -m "Prepara los datos bancarios"
+git push -u origin dev/data-cleaning
 ```
 
-Si todavía no configuraste el repositorio remoto, agrega la URL de tu repositorio y comprueba la configuración:
+Después, abre un pull request para revisar e integrar los cambios en `main`. Si aún no configuraste el remoto, añade la URL del repositorio:
 
 ```bash
 git remote add origin <URL_DEL_REPOSITORIO>
 git remote -v
 ```
 
+## 🧰 Herramientas recomendadas
+
+Para editar y revisar este README en Visual Studio Code:
+
+- [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one): atajos, edición de listas y tabla de contenidos.
+- [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint): detecta problemas de formato y ayuda a mantener Markdown consistente.
+
+También puedes abrir la vista previa integrada de Markdown con **Ctrl+Shift+V** (Windows/Linux) o **Cmd+Shift+V** (macOS). No es necesario instalar extensiones para ver el README en GitHub.
+
 ## 👨‍🏫 Autor
 
 **Juan Roimer Bautista Huingo**
 
-Proyecto educativo sobre Big Data, Python y bases de datos NoSQL.
-
-Fecha: 07.12.2026
+Proyecto educativo de Big Data, Python y bases de datos NoSQL · 07.12.2026

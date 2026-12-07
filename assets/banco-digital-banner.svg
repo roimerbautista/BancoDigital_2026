@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">Banco Digital</title>
+  <desc id="description">Datos, análisis y visualización para un proyecto educativo de banca digital.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1830"/>
+      <stop offset="1" stop-color="#123b56"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#43d9c5"/>
+      <stop offset="1" stop-color="#83f0ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="26" fill="url(#background)"/>
+  <circle cx="1090" cy="48" r="180" fill="#ffffff" opacity=".035"/>
+  <circle cx="980" cy="344" r="205" fill="#43d9c5" opacity=".06"/>
+  <path d="M0 286C220 250 380 354 650 292s350-55 550-8v56H0z" fill="#071426" opacity=".45"/>
+  <path d="M0 298C230 264 370 357 650 304s370-49 550-7" fill="none" stroke="#43d9c5" stroke-opacity=".23" stroke-width="2"/>
+
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="78" y="106" fill="#83f0ca" font-size="16" font-weight="700" letter-spacing="4">PROYECTO EDUCATIVO · BIG DATA</text>
+    <text x="74" y="180" fill="#f3f7fb" font-size="57" font-weight="750" letter-spacing="1">BANCO DIGITAL</text>
+    <rect x="78" y="207" width="76" height="4" rx="2" fill="url(#accent)"/>
+    <text x="78" y="251" fill="#c6d6e2" font-size="22" font-weight="400">Datos · análisis · visualización</text>
+  </g>
+
+  <g transform="translate(824 77)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 90 148 28l110 62" stroke="#83f0ca" stroke-width="6"/>
+    <path d="M55 96h186M68 104v91m44-91v91m44-91v91m44-91v91M54 202h188" stroke="#d7e8f0" stroke-opacity=".9" stroke-width="5"/>
+    <path d="M68 195h132" stroke="#43d9c5" stroke-width="5"/>
+    <path d="M23 219h220" stroke="#83f0ca" stroke-opacity=".6" stroke-width="3"/>
+    <rect x="212" y="17" width="102" height="74" rx="12" fill="#102c45" stroke="#43d9c5" stroke-opacity=".8" stroke-width="2"/>
+    <path d="m229 71 19-17 16 9 29-29" stroke="#83f0ca" stroke-width="4"/>
+    <circle cx="229" cy="71" r="4" fill="#83f0ca" stroke="none"/>
+    <circle cx="248" cy="54" r="4" fill="#83f0ca" stroke="none"/>
+    <circle cx="264" cy="63" r="4" fill="#83f0ca" stroke="none"/>
+    <circle cx="293" cy="34" r="4" fill="#83f0ca" stroke="none"/>
+  </g>
+</svg>
