@@ -88,21 +88,16 @@ BancoDigital_2026/
 
 ## 🌱 Flujo de trabajo con Git
 
-Ejemplo de flujo con una rama de trabajo y publicación para revisión:
+El repositorio utiliza las ramas `main`, `dev` y `data_cleaning`. Para trabajar en limpieza de datos, confirma que estás en `data_cleaning`, registra tus cambios y publícalos:
 
 ```bash
-git switch -c dev/data-cleaning
+git switch data_cleaning
 git add .
-git commit -m "Prepara los datos bancarios"
-git push -u origin dev/data-cleaning
+git commit -m "Actualiza la guía del proyecto"
+git push origin data_cleaning
 ```
 
-Después, abre un pull request para revisar e integrar los cambios en `main`. Si aún no configuraste el remoto, añade la URL del repositorio:
-
-```bash
-git remote add origin <URL_DEL_REPOSITORIO>
-git remote -v
-```
+Cuando los cambios estén listos, abre un pull request de `data_cleaning` hacia `main` para revisarlos e integrarlos. Si el repositorio está conectado a Jenkins, comprueba el resultado de la ejecución disparada por el push en Jenkins antes de considerar que el despliegue terminó; este repositorio no incluye actualmente un `Jenkinsfile`.
 
 ## 🧰 Herramientas recomendadas
 
