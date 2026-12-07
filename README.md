@@ -97,7 +97,7 @@ git commit -m "Actualiza la guía del proyecto"
 git push origin data_cleaning
 ```
 
-Cuando los cambios estén listos, abre un pull request de `data_cleaning` hacia `main` para revisarlos e integrarlos. Si el repositorio está conectado a Jenkins, comprueba el resultado de la ejecución disparada por el push. Una compilación `SUCCESS` confirma que el job terminó correctamente; el despliegue solo ocurre si el job tiene pasos explícitos para publicarlo. Este repositorio no incluye actualmente un `Jenkinsfile`.
+Cuando los cambios estén listos, abre un pull request de `data_cleaning` hacia `main` para revisarlos e integrarlos. Si Jenkins tiene configurado el webhook de GitHub y puede recibir conexiones, un push puede iniciar la ejecución casi al instante; con consulta SCM, se iniciará en el siguiente sondeo. Comprueba el resultado en Jenkins: `SUCCESS` confirma que el job terminó correctamente, pero el despliegue solo ocurre si el job tiene pasos explícitos para publicarlo. Este repositorio no incluye actualmente un `Jenkinsfile`.
 
 ## 🧰 Herramientas recomendadas
 
